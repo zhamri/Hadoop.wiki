@@ -4,6 +4,13 @@
 /usr/local/Cellar/hadoop/3.3.6/sbin  (start and stop). update the path at .zshrc
 ```
 
+## HADOOP_HOME
+```
+/usr/local/Cellar/hadoop/3.3.6
+
+/Users/zhamri/Hadoop/hadoop-3.3.6/etc/hadoop
+```
+
 ## Start
 ```
 % sbin/start-dfs.sh
