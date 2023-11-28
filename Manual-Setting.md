@@ -54,5 +54,11 @@ yarn-site.xml
   </property>
 </configuration>
 ```
-
+```
 Goto Mac Setting -> Sharing -> Remote Login -> On
+```
+
+### Format namenode (do only once)
+```
+% bin/hdfs namenode -format
+```
