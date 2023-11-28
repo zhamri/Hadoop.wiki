@@ -1,6 +1,13 @@
 ## Where is the Setting Files?
 ```
+/Users/zhamri/Hadoop/hadoop-3.3.6/etc/hadoop (atau)
 /usr/local/Cellar/hadoop/3.3.6/libexec/etc/hadoop
+
+1. hadoop-env.sh
+2. core-site.xml
+3. hdfs-site.xml
+4. mapred-site.xml
+5. yarn-site.xml
 ```
 
 hdfs-site.xml
