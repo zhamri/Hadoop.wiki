@@ -1,7 +1,14 @@
 ## Start
 ```
-start-dfs.sh
-start-yarn.sh
+% sbin/start-dfs.sh
+20177 SecondaryNameNode
+19916 NameNode
+20028 DataNode
+
+% sbin/start-yarn.sh
+Starting resourcemanager
+Starting nodemanagers
+
 (mr-jobhistory-daemon.sh start historyserver) - lama
 
 mapred --daemon start historyserver
