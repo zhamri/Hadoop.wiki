@@ -14,6 +14,16 @@ Starting nodemanagers
 mapred --daemon start historyserver
 ```
 
+Open Browser:
+1. http://localhost:9870/dfshealth.html#tab-overview
+
+
+```
+% bin/hdfs dfs -mkdir /user
+% bin/hdfs dfs -mkdir /user/zhamri
+% jps (Java Virtual Machine Process Status Tool) 
+```
+
 ## Stop
 ```
 stop-dfs.sh
