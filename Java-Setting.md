@@ -1,6 +1,8 @@
 ```
 % mate .zshrc
 
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
+
 JAVA_HOME=$(/usr/libexec/java_home -v1.8)
 export PATH=$PATH:$JAVA_HOME/bin
 
