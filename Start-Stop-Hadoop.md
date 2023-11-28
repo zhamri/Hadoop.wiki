@@ -1,3 +1,9 @@
+## Installation Directory:
+```
+/usr/local/Cellar/hadoop/3.3.6/bin
+/usr/local/Cellar/hadoop/3.3.6/sbin  (start and stop). update the path at .zshrc
+```
+
 ## Start
 ```
 % sbin/start-dfs.sh
