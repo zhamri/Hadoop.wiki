@@ -1,6 +1,7 @@
 ## Download:
+1. https://hadoop.apache.org/release/3.3.6.html
 1. https://www.apache.org/dyn/closer.cgi/hadoop/common (then choose HTTP)
-2. https://dlcdn.apache.org/hadoop/common/
+1. https://dlcdn.apache.org/hadoop/common/
 
 ## Guide:
 1. https://www.hellocodeclub.com/install-hadoop-on-mac-ultimate-step-by-step-guide
